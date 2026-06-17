@@ -1,0 +1,113 @@
+<!-- Menu de Navegação -->
+<nav class="navbar navbar-expand-xl bg-dark navbar-dark fixed-top bg-topo col-sm-12" id="navbar-id">
+    <div class="container-fluid">
+        <a class="navbar-brand" routerLink="/home">Logo</a>
+
+        <!-- Botão Menu de Navegação -->
+        <button class="navbar-toggler" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#navbarToggleExternalContent" 
+                aria-controls="navbarToggleExternalContent" 
+                aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarToggleExternalContent">
+            <ul class="nav navbar-nav navbar-right ml-auto ml-menu">
+                <li class="nav-item">
+                    <a class="nav-link" 
+                       routerLinkActive="active" 
+                       routerLink="/home">
+                       Home
+                    </a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" 
+                       routerLink="#" 
+                       role="button" 
+                       data-bs-toggle="dropdown" 
+                       routerLinkActive="active"
+                       aria-expanded="false">
+                        Igreja
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item"  routerLink="/nossa-historia">Nossa Historia</a></li>
+                        <li><a class="dropdown-item" routerLink="/lideranca">Liderança</a></li>
+                        <li><a class="dropdown-item" routerLink="/palavra">Palavra</a></li>
+                        <li><a class="dropdown-item" routerLink="/historia-igreja">Historia da Igreja</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" 
+                       routerLink="#" 
+                       role="button" 
+                       data-bs-toggle="dropdown" 
+                       aria-expanded="false" 
+                       routerLinkActive="active">
+                       Projeto
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item"  routerLink="/missoes">Missões</a></li>
+                        <li><a class="dropdown-item" routerLink="/renacer">Renacer</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" 
+                        routerLink="/culto"
+                         routerLinkActive="active"
+                         ariaCurrentWhenActive="page">
+                         Culto
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" 
+                    routerLink="/departamento" 
+                    routerLinkActive="active">
+                    Departamento
+                </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" 
+                       routerLink="/galeria"
+                       routerLinkActive="active">
+                       Galeria
+                    </a>
+                </li>
+                <li class="nav-item ">
+                    <a class="nav-link" 
+                       routerLink="/colaboradores" 
+                       routerLinkActive="active">
+                       Colaboradores
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" 
+                       routerLink="/contribua"
+                       routerLinkActive="active">
+                       Contribua
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" 
+                       routerLink="/ong"
+                       routerLinkActive="active">
+                       Ong
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" 
+                       routerLink="/fale-conosco"
+                       routerLinkActive="active">
+                       Fale conosco
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+
+
